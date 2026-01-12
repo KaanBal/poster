@@ -1,483 +1,474 @@
 <!DOCTYPE html>
 <html lang="tr">
-  <head>
-    <meta charset="UTF-8" />
-    <title>KTÜ A1 Akademik Poster</title>
-    <style>
-      @import url("https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap");
 
-      /* --- TEMEL AYARLAR --- */
-      * {
-        box-sizing: border-box; /* Padding ve border'ın genişliği bozmamasını sağlar */
-      }
+<head>
+  <meta charset="UTF-8" />
+  <title>KTÜ A1 Akademik Poster</title>
+  <style>
+    @import url("https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap");
 
-      @page {
-        size: A1 portrait;
-        margin: 0;
-      }
+    /* --- TEMEL AYARLAR --- */
+    * {
+      box-sizing: border-box;
+      /* Padding ve border'ın genişliği bozmamasını sağlar */
+    }
 
-      body {
-        margin: 0;
-        padding: 0;
-        background-color: #f0f0f0;
-        font-family: "Roboto", sans-serif;
-        width: 594mm;
-        height: 841mm;
-        display: flex;
-        justify-content: center;
-      }
+    @page {
+      size: A1 portrait;
+      margin: 0;
+    }
 
-      .poster-container {
-        width: 594mm;
-        height: 841mm;
-        background-color: white;
-        display: flex;
-        flex-direction: column;
-        padding: 15mm;
-        overflow: hidden; /* Sayfa dışına taşmayı engeller */
-      }
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #f0f0f0;
+      font-family: "Roboto", sans-serif;
+      width: 594mm;
+      height: 841mm;
+      display: flex;
+      justify-content: center;
+    }
 
-      /* --- HEADER --- */
-      .header-section {
-        border-bottom: 3mm solid #004078;
-        border-top: 3mm solid #004078;
-        padding: 5mm 0;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        margin-bottom: 8mm;
-        flex-shrink: 0;
-      }
+    .poster-container {
+      width: 594mm;
+      height: 841mm;
+      background-color: white;
+      display: flex;
+      flex-direction: column;
+      padding: 15mm;
+      overflow: hidden;
+      /* Sayfa dışına taşmayı engeller */
+    }
 
-      .logo-box {
-        flex: 0 0 16%;
-        text-align: center;
-      }
-      .logo-box img {
-        width: 100%;
-        max-width: 150mm;
-        height: auto;
-      }
-      .title-box {
-        flex-grow: 1;
-        text-align: center;
-      }
-      .uni-title {
-        font-size: 26pt;
-        font-weight: 700;
-        color: #004078;
-        margin-bottom: 2mm;
-      }
-      .project-name {
-        font-size: 44pt;
-        font-weight: 900;
-        color: #a6192e;
-        line-height: 1.1;
-        margin: 4mm 0;
-      }
-      .student-list {
-        display: flex;
-        justify-content: center;
-        gap: 12mm;
-        margin-top: 4mm;
-        font-size: 17pt;
-        font-weight: 500;
-        color: #333;
-      }
-      .student-item span {
-        display: block;
-        font-size: 13pt;
-        color: #666;
-        margin-top: 1mm;
-      }
+    /* --- HEADER --- */
+    .header-section {
+      border-bottom: 3mm solid #004078;
+      border-top: 3mm solid #004078;
+      padding: 5mm 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8mm;
+      flex-shrink: 0;
+    }
 
-      /* --- UYGULAMA AKIŞI (ÜST) --- */
-      .flow-section {
-        width: 100%;
-        background-color: #f8f9fa;
-        border: 1px solid #ddd;
-        border-radius: 4mm;
-        padding: 6mm;
-        margin-bottom: 8mm;
-        display: flex;
-        flex-direction: column;
-        gap: 6mm;
-      }
+    .logo-box {
+      flex: 0 0 16%;
+      text-align: center;
+    }
 
-      .flow-header {
-        text-align: center;
-        font-size: 20pt;
-        font-weight: 900;
-        color: #004078;
-        text-transform: uppercase;
-        border-bottom: 3px solid #a6192e;
-        display: inline-block;
-        margin: 0 auto 2mm auto;
-        padding-bottom: 2mm;
-      }
+    .logo-box img {
+      width: 100%;
+      max-width: 150mm;
+      height: auto;
+    }
 
-      .flow-row {
-        display: flex;
-        justify-content: space-between;
-        gap: 10mm; /* Alt kısımdaki main-content gap ile aynı olmalı */
-        height: 155mm;
-      }
+    .title-box {
+      flex-grow: 1;
+      text-align: center;
+    }
 
-      .flow-group {
-        flex: 1; /* Tam olarak yarı genişlik */
-        background: white;
-        border: 1px solid #eee;
-        border-radius: 3mm;
-        padding: 0 6mm;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
-      }
+    .uni-title {
+      font-size: 26pt;
+      font-weight: 700;
+      color: #004078;
+      margin-bottom: 2mm;
+    }
 
-      .flow-img {
-        height: 92%;
-        max-width: 32%;
-        object-fit: contain;
-        border: 1px solid #ccc;
-        border-radius: 2mm;
-        box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
-      }
+    .project-name {
+      font-size: 44pt;
+      font-weight: 900;
+      color: #a6192e;
+      line-height: 1.1;
+      margin: 4mm 0;
+    }
 
-      .flow-text-container {
-        flex: 1;
-        height: 100%;
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        gap: 8mm;
-        padding: 0 4mm;
-      }
+    .student-list {
+      display: flex;
+      justify-content: center;
+      gap: 12mm;
+      margin-top: 4mm;
+      font-size: 17pt;
+      font-weight: 500;
+      color: #333;
+    }
 
-      .text-item {
-        text-align: left;
-        border-left: 6px solid #a6192e;
-        padding-left: 4mm;
-      }
+    .student-item span {
+      display: block;
+      font-size: 13pt;
+      color: #666;
+      margin-top: 1mm;
+    }
 
-      .text-item.right-align {
-        text-align: right;
-        border-left: none;
-        border-right: 6px solid #004078;
-        padding-left: 0;
-        padding-right: 4mm;
-      }
+    /* --- UYGULAMA AKIŞI (ÜST) --- */
+    .flow-section {
+      width: 100%;
+      background-color: #f8f9fa;
+      border: 1px solid #ddd;
+      border-radius: 4mm;
+      padding: 6mm;
+      margin-bottom: 8mm;
+      display: flex;
+      flex-direction: column;
+      gap: 6mm;
+    }
 
-      .flow-step-title {
-        font-weight: 900;
-        font-size: 16pt;
-        display: block;
-        margin-bottom: 1mm;
-      }
-      .flow-step-title.red {
-        color: #a6192e;
-      }
-      .flow-step-title.blue {
-        color: #004078;
-      }
+    .flow-header {
+      text-align: center;
+      font-size: 20pt;
+      font-weight: 900;
+      color: #004078;
+      text-transform: uppercase;
+      border-bottom: 3px solid #a6192e;
+      display: inline-block;
+      margin: 0 auto 2mm auto;
+      padding-bottom: 2mm;
+    }
 
-      .flow-desc {
-        font-size: 12pt;
-        color: #333;
-        line-height: 1.3;
-        display: block;
-      }
+    .flow-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 10mm;
+      /* Alt kısımdaki main-content gap ile aynı olmalı */
+      height: 155mm;
+    }
 
-      /* --- ANA İÇERİK (ALT) --- */
-      .main-content {
-        display: flex;
-        gap: 10mm; /* Üstteki flow-row gap ile aynı */
-        flex-grow: 1;
-        width: 100%;
-      }
+    .flow-group {
+      flex: 1;
+      /* Tam olarak yarı genişlik */
+      background: white;
+      border: 1px solid #eee;
+      border-radius: 3mm;
+      padding: 0 6mm;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    }
 
-      .left-column,
-      .right-column {
-        flex: 1; /* Üstteki flow-group'lar ile dikeyde tam hizalanır */
-        display: flex;
-        flex-direction: column;
-        gap: 8mm;
-      }
+    .flow-img {
+      height: 92%;
+      max-width: 32%;
+      object-fit: contain;
+      border: 1px solid #ccc;
+      border-radius: 2mm;
+      box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+    }
 
-      /* KUTU STİLLERİ */
-      .architecture-box,
-      .ai-box,
-      .tech-image-box {
-        width: 100%;
-        border: 3px solid #004078;
-        background-color: #fff;
-        border-radius: 3mm;
-        padding: 5mm;
-        display: flex;
-        flex-direction: column;
-        text-align: center;
-      }
+    .flow-text-container {
+      flex: 1;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 8mm;
+      padding: 0 4mm;
+    }
 
-      .architecture-box {
-        flex: 0 0 200mm; /* Mimari görseline daha fazla alan */
-      }
+    .text-item {
+      text-align: left;
+      border-left: 6px solid #a6192e;
+      padding-left: 4mm;
+    }
 
-      .ai-box {
-        flex: 1; /* Kalan alanı kaplar */
-      }
+    .text-item.right-align {
+      text-align: right;
+      border-left: none;
+      border-right: 6px solid #004078;
+      padding-left: 0;
+      padding-right: 4mm;
+    }
 
-      .tech-image-box {
-        flex: 1; /* İki teknoloji kutusu eşit bölünür */
-      }
+    .flow-step-title {
+      font-weight: 900;
+      font-size: 16pt;
+      display: block;
+      margin-bottom: 1mm;
+    }
 
-      .architecture-title,
-      .ai-title,
-      .tech-title {
-        font-size: 18pt;
-        font-weight: 900;
-        color: #004078;
-        text-transform: uppercase;
-        border-bottom: 2px solid #a6192e;
-        padding-bottom: 2mm;
-        margin-bottom: 4mm;
-      }
+    .flow-step-title.red {
+      color: #a6192e;
+    }
 
-      /* GÖRSELLERİ SIĞDIRMA */
-      .architecture-box img,
-      .ai-box img,
-      .tech-image-box img {
-        width: 100%;
-        height: auto;
-        max-height: 95%;
-        object-fit: contain;
-        flex-grow: 1;
-      }
+    .flow-step-title.blue {
+      color: #004078;
+    }
 
-      .footer {
-        margin-top: 5mm;
-        border-top: 1px solid #ccc;
-        padding-top: 3mm;
-        text-align: center;
-        font-size: 12pt;
-        color: #666;
-        flex-shrink: 0;
-      }
-    </style>
-  </head>
-  <body>
-    <div class="poster-container">
-      <header class="header-section">
-        <div class="logo-box">
-          <img src="ktuLogo.png" alt="KTÜ Logo" />
+    .flow-desc {
+      font-size: 12pt;
+      color: #333;
+      line-height: 1.3;
+      display: block;
+    }
+
+    /* --- ANA İÇERİK (ALT) --- */
+    .main-content {
+      display: flex;
+      gap: 10mm;
+      /* Üstteki flow-row gap ile aynı */
+      flex-grow: 1;
+      width: 100%;
+    }
+
+    .left-column,
+    .right-column {
+      flex: 1;
+      /* Üstteki flow-group'lar ile dikeyde tam hizalanır */
+      display: flex;
+      flex-direction: column;
+      gap: 8mm;
+    }
+
+    /* KUTU STİLLERİ */
+    .architecture-box,
+    .ai-box,
+    .tech-image-box {
+      width: 100%;
+      border: 3px solid #004078;
+      background-color: #fff;
+      border-radius: 3mm;
+      padding: 5mm;
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .architecture-box {
+      flex: 0 0 200mm;
+      /* Mimari görseline daha fazla alan */
+    }
+
+    .ai-box {
+      flex: 1;
+      /* Kalan alanı kaplar */
+    }
+
+    .tech-image-box {
+      flex: 1;
+      /* İki teknoloji kutusu eşit bölünür */
+    }
+
+    .architecture-title,
+    .ai-title,
+    .tech-title {
+      font-size: 18pt;
+      font-weight: 900;
+      color: #004078;
+      text-transform: uppercase;
+      border-bottom: 2px solid #a6192e;
+      padding-bottom: 2mm;
+      margin-bottom: 4mm;
+    }
+
+    /* GÖRSELLERİ SIĞDIRMA */
+    .architecture-box img,
+    .ai-box img,
+    .tech-image-box img {
+      width: 100%;
+      height: auto;
+      max-height: 95%;
+      object-fit: contain;
+      flex-grow: 1;
+    }
+
+    .footer {
+      margin-top: 5mm;
+      border-top: 1px solid #ccc;
+      padding-top: 3mm;
+      text-align: center;
+      font-size: 12pt;
+      color: #666;
+      flex-shrink: 0;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="poster-container">
+    <header class="header-section">
+      <div class="logo-box">
+        <img src="ktuLogo.png" alt="KTÜ Logo" />
+      </div>
+      <div class="title-box">
+        <div class="uni-title">
+          KARADENİZ TEKNİK ÜNİVERSİTESİ<br />
+          <span style="font-size: 18pt; font-weight: 400; color: #555">Bilgisayar Mühendisliği Bölümü</span>
         </div>
-        <div class="title-box">
-          <div class="uni-title">
-            KARADENİZ TEKNİK ÜNİVERSİTESİ<br />
-            <span style="font-size: 18pt; font-weight: 400; color: #555"
-              >Bilgisayar Mühendisliği Bölümü</span
-            >
-          </div>
-          <div class="project-name">
-            YAPAY ZEKA DESTEKLİ<br />MESAJLAŞMA UYGULAMASI
-          </div>
-          <div class="student-list">
-            <div class="student-item">Kaan Bal<span>416503</span></div>
-            <div class="student-item">Bedirhan Koz<span>415002</span></div>
-            <div class="student-item">Alihan Çelik<span>416547</span></div>
-            <div
-              class="student-item"
-              style="
+        <div class="project-name">
+          YAPAY ZEKA DESTEKLİ<br />MESAJLAŞMA UYGULAMASI
+        </div>
+        <div class="student-list">
+          <div class="student-item">Kaan Bal<span>416503</span></div>
+          <div class="student-item">Bedirhan Koz<span>415002</span></div>
+          <div class="student-item">Alihan Çelik<span>416547</span></div>
+          <div class="student-item" style="
                 border-left: 2px solid #ccc;
                 padding-left: 8mm;
                 margin-top: 1mm;
-              "
-            >
-              Danışman: Dr. Öğr. Üyesi Bahar Hatipoğlu Yılmaz
-            </div>
-          </div>
-        </div>
-        <div class="logo-box"><img src="ktuPcLogo.png" alt="Bölüm Logo" /></div>
-      </header>
-
-      <div class="flow-section">
-        <div class="flow-header">Uygulama Akışı ve Kullanıcı Deneyimi</div>
-
-        <div class="flow-row">
-          <div class="flow-group">
-            <img src="1_signup.png" class="flow-img" alt="Kayıt" />
-            <div class="flow-text-container">
-              <div class="text-item">
-                <span class="flow-step-title red">1. Kayıt (Sign Up)</span>
-                <span class="flow-desc"
-                  >Jetpack Compose validasyonları ile veriler kontrol edilir ve
-                  HTTPS üzerinden iletilir.</span
-                >
-              </div>
-              <div class="text-item right-align">
-                <span class="flow-step-title blue">2. Giriş (Login)</span>
-                <span class="flow-desc"
-                  >JWT standardı ile kimlik doğrulama yapılır. Token şifreli
-                  Keystore'da saklanır.</span
-                >
-              </div>
-            </div>
-            <img src="2_login.png" class="flow-img" alt="Giriş" />
-          </div>
-
-          <div class="flow-group">
-            <img src="3_add.png" class="flow-img" alt="Ekle" />
-            <div class="flow-text-container">
-              <div class="text-item">
-                <span class="flow-step-title red">3. Kullanıcı Arama</span>
-                <span class="flow-desc"
-                  >Spring Boot API üzerinden benzersiz "username" ile anlık
-                  arama yapılır.</span
-                >
-              </div>
-              <div class="text-item right-align">
-                <span class="flow-step-title blue">4. İstek Yönetimi</span>
-                <span class="flow-desc"
-                  >Gelen istekler kabul edildiğinde Signal Protokolü X3DH süreci
-                  başlar.</span
-                >
-              </div>
-            </div>
-            <img src="4_req.png" class="flow-img" alt="İstekler" />
-          </div>
-        </div>
-
-        <div class="flow-row">
-          <div class="flow-group">
-            <img src="5_friends.png" class="flow-img" alt="Liste" />
-            <div class="flow-text-container">
-              <div class="text-item">
-                <span class="flow-step-title red">5. Arkadaş Listesi</span>
-                <span class="flow-desc"
-                  >WebSocket bağlantısı ile çevrimiçi durumları gerçek zamanlı
-                  güncellenir.</span
-                >
-              </div>
-              <div class="text-item right-align">
-                <span class="flow-step-title blue">6. Güvenli Sohbet</span>
-                <span class="flow-desc"
-                  >Double Ratchet ile uçtan uca şifreleme ve BERTurk ile duygu
-                  analizi yapılır.</span
-                >
-              </div>
-            </div>
-            <img src="6_chat.png" class="flow-img" alt="Sohbet" />
-          </div>
-
-          <div class="flow-group">
-            <img src="7_calls.png" class="flow-img" alt="Arama" />
-            <div class="flow-text-container">
-              <div class="text-item">
-                <span class="flow-step-title red">7. WebRTC Aramalar</span>
-                <span class="flow-desc"
-                  >Sesli ve görüntülü görüşmeler P2P olarak yüksek kalitede
-                  gerçekleştirilir.</span
-                >
-              </div>
-              <div class="text-item right-align">
-                <span class="flow-step-title blue">8. Profil & Veri</span>
-                <span class="flow-desc"
-                  >Profil yönetimi ve yerel Room veritabanı ile mesaj geçmişi
-                  saklanır.</span
-                >
-              </div>
-            </div>
-            <img src="8_settings.png" class="flow-img" alt="Ayarlar" />
+              ">
+            Danışman: Dr. Öğr. Üyesi Bahar Hatipoğlu Yılmaz
           </div>
         </div>
       </div>
+      <div class="logo-box"><img src="ktuPcLogo.png" alt="Bölüm Logo" style="width: 280px; height: 280px;" /></div>
+    </header>
 
-      <div class="main-content">
-        <div class="left-column">
-          <div class="architecture-box">
-            <div class="architecture-title">Sistem Mimarisi</div>
-            <img src="mimari2.jpg" alt="Mimari Diyagram" />
-          </div>
+    <div class="flow-section">
+      <div class="flow-header">Uygulama Akışı ve Kullanıcı Deneyimi</div>
 
-          <div class="ai-box">
-            <div class="ai-title">Uçtan Uca Şifreleme (E2EE)</div>
-            <img src="signal-protocol.png" alt="Signal Protocol Diagram" />
-            <div
-              class="text-item"
-              style="
-                margin-top: 10px;
-                border-left: 4px solid #2ecc71;
-                padding-left: 15px;
-              "
-            >
-              <h4 style="color: #2ecc71; margin-bottom: 5px; font-size: 16pt">
-                Signal Protokolü
-              </h4>
-              <p class="flow-desc" style="font-size: 14pt; line-height: 1.3">
-                <b>X3DH</b> ve <b>Double Ratchet</b> algoritmaları ile mesaj
-                bazlı şifreleme anahtarları türetilerek tam gizlilik sağlanır.
-              </p>
+      <div class="flow-row">
+        <div class="flow-group">
+          <img src="1_signup.png" class="flow-img" alt="Kayıt" />
+          <div class="flow-text-container">
+            <div class="text-item">
+              <span class="flow-step-title red">1. Kayıt (Sign Up)</span>
+              <span class="flow-desc">Jetpack Compose validasyonları ile veriler kontrol edilir ve
+                HTTPS üzerinden iletilir.</span>
+            </div>
+            <div class="text-item right-align">
+              <span class="flow-step-title blue">2. Giriş (Login)</span>
+              <span class="flow-desc">JWT standardı ile kimlik doğrulama yapılır. Token şifreli
+                Keystore'da saklanır.</span>
             </div>
           </div>
+          <img src="2_login.png" class="flow-img" alt="Giriş" />
         </div>
 
-        <div class="right-column">
-          <div class="tech-image-box">
-            <div class="tech-title">WebRTC İletişim Mimarisi</div>
-            <img src="webRTC.png" alt="WebRTC Diagram" />
-            <div
-              class="text-item"
-              style="
-                margin-top: 10px;
-                border-left: 4px solid #a6192e;
-                padding-left: 15px;
-                text-align: left;
-              "
-            >
-              <h4 style="color: #a6192e; margin-bottom: 5px; font-size: 16pt">
-                P2P İletişim
-              </h4>
-              <p class="flow-desc" style="font-size: 14pt; line-height: 1.3">
-                Sesli ve görüntülü verilerin doğrudan cihazlar arası, düşük
-                gecikmeli ve güvenli iletimini sağlar.
-              </p>
+        <div class="flow-group">
+          <img src="3_add.png" class="flow-img" alt="Ekle" />
+          <div class="flow-text-container">
+            <div class="text-item">
+              <span class="flow-step-title red">3. Kullanıcı Arama</span>
+              <span class="flow-desc">Spring Boot API üzerinden benzersiz "username" ile anlık
+                arama yapılır.</span>
+            </div>
+            <div class="text-item right-align">
+              <span class="flow-step-title blue">4. İstek Yönetimi</span>
+              <span class="flow-desc">Gelen istekler kabul edildiğinde Signal Protokolü X3DH süreci
+                başlar.</span>
             </div>
           </div>
-
-          <div class="tech-image-box">
-            <div class="tech-title">Yapay Zeka - Duygu Analizi</div>
-            <img src="yapayzeka1.png" alt="BERTurk Model" />
-            <div
-              style="
-                padding: 8px;
-                background: #f0f4f8;
-                border-radius: 8px;
-                margin-top: 5px;
-              "
-            >
-              <div
-                class="text-item"
-                style="border-left-color: #004078; text-align: left"
-              >
-                <span class="flow-step-title blue" style="font-size: 16pt"
-                  >BERTurk ve Dijital Empati</span
-                >
-                <span
-                  class="flow-desc"
-                  style="font-size: 14pt; line-height: 1.3"
-                >
-                  Mesajlar anlık analiz edilerek duygusal ton (Pozitif, Negatif,
-                  Nötr) belirlenir ve geri bildirim sunulur.
-                </span>
-              </div>
-            </div>
-          </div>
+          <img src="4_req.png" class="flow-img" alt="İstekler" />
         </div>
       </div>
 
-      <div class="footer">
-        © 2026 Karadeniz Teknik Üniversitesi - Bilgisayar Mühendisliği Bölümü.
-        Tüm hakları saklıdır.
+      <div class="flow-row">
+        <div class="flow-group">
+          <img src="5_friends.png" class="flow-img" alt="Liste" />
+          <div class="flow-text-container">
+            <div class="text-item">
+              <span class="flow-step-title red">5. Arkadaş Listesi</span>
+              <span class="flow-desc">WebSocket bağlantısı ile çevrimiçi durumları gerçek zamanlı
+                güncellenir.</span>
+            </div>
+            <div class="text-item right-align">
+              <span class="flow-step-title blue">6. Güvenli Sohbet</span>
+              <span class="flow-desc">Double Ratchet ile uçtan uca şifreleme ve BERTurk ile duygu
+                analizi yapılır.</span>
+            </div>
+          </div>
+          <img src="6_chat.png" class="flow-img" alt="Sohbet" />
+        </div>
+
+        <div class="flow-group">
+          <img src="7_calls.png" class="flow-img" alt="Arama" />
+          <div class="flow-text-container">
+            <div class="text-item">
+              <span class="flow-step-title red">7. WebRTC Aramalar</span>
+              <span class="flow-desc">Sesli ve görüntülü görüşmeler P2P olarak yüksek kalitede
+                gerçekleştirilir.</span>
+            </div>
+            <div class="text-item right-align">
+              <span class="flow-step-title blue">8. Profil & Veri</span>
+              <span class="flow-desc">Profil yönetimi ve yerel Room veritabanı ile mesaj geçmişi
+                saklanır.</span>
+            </div>
+          </div>
+          <img src="8_settings.png" class="flow-img" alt="Ayarlar" />
+        </div>
       </div>
     </div>
-  </body>
+
+    <div class="main-content">
+      <div class="left-column">
+        <div class="architecture-box">
+          <div class="architecture-title">Sistem Mimarisi</div>
+          <img src="mimari2.jpg" alt="Mimari Diyagram" />
+        </div>
+
+        <div class="ai-box">
+          <div class="ai-title">Uçtan Uca Şifreleme (E2EE)</div>
+          <img src="signal-protocol.png" alt="Signal Protocol Diagram" />
+          <div class="text-item" style="
+                margin-top: 10px;
+                border-radius: 10px;
+                border-left: 4px solid #2ecc71;
+                padding-left: 15px;
+                background-color: #e7faef;
+              ">
+            <h4 style="color: #2ecc71; margin-bottom: 5px; font-size: 16pt">
+              Signal Protokolü
+            </h4>
+            <p class="flow-desc" style="font-size: 14pt; line-height: 1.3">
+              <b>X3DH</b> ve <b>Double Ratchet</b> algoritmaları ile mesaj
+              bazlı şifreleme anahtarları türetilerek tam gizlilik sağlanır.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="right-column">
+        <div class="tech-image-box">
+          <div class="tech-title">WebRTC İletişim Mimarisi</div>
+          <img src="webRTC.png" alt="WebRTC Diagram" />
+          <div class="text-item" style="
+                margin-top: 10px;
+                border-left: 4px solid #a6192e;
+                background-color: #fdecef;
+                border-radius: 10px;
+                padding-left: 15px;
+                text-align: left;
+              ">
+            <h4 style="color: #a6192e; margin-bottom: 5px; font-size: 16pt">
+              P2P İletişim
+            </h4>
+            <p class="flow-desc" style="font-size: 14pt; line-height: 1.3">
+              Sesli ve görüntülü verilerin doğrudan cihazlar arası, düşük
+              gecikmeli ve güvenli iletimini sağlar.
+            </p>
+          </div>
+        </div>
+
+        <div class="tech-image-box">
+          <div class="tech-title">Yapay Zeka - Duygu Analizi</div>
+          <img src="yapayzeka1.png" alt="BERTurk Model" />
+
+          <div class="text-item" style="
+                margin-top: 10px;
+                border-left: 4px solid #004078;
+                background-color: #e7f4ff;
+                border-radius: 10px;
+                padding-left: 15px;
+                text-align: left;
+              ">
+            <h4 style="color: #004078; margin-bottom: 5px; font-size: 16pt">
+              BERTurk ve Dijital Empati
+            </h4>
+            <p class="flow-desc" style="font-size: 14pt; line-height: 1.3">
+              Mesajlar anlık analiz edilerek duygusal ton (Pozitif, Negatif,
+              Nötr) belirlenir ve geri bildirim sunulur.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      © 2026 Karadeniz Teknik Üniversitesi - Bilgisayar Mühendisliği Bölümü.
+      Tüm hakları saklıdır.
+    </div>
+  </div>
+</body>
+
 </html>
